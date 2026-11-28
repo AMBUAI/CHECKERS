@@ -1,0 +1,6 @@
+{
+  "name": "Checkers",
+  "description": "Mobile-first American Checkers with 5-level minimax AI and real-time authoritative online multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
